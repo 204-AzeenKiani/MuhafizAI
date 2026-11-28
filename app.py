@@ -619,8 +619,8 @@ with st.sidebar:
 
     st.header(t["sidebar_header"])
     default_key = st.secrets.get("GEMINI_API_KEY", "") if "GEMINI_API_KEY" in st.secrets else ""
-user_api_key = st.text_input("Gemini API Key (Optional)", type="password", placeholder="AIza...")
-api_key = user_api_key.strip() or default_key
+    user_api_key = st.text_input("Gemini API Key (Optional)", type="password", placeholder="AIza...")
+    api_key = user_api_key.strip() or default_key
 
     if st.button(t["test_btn"], use_container_width=True):
         if not api_key.strip():
